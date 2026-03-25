@@ -30,7 +30,7 @@ cd ~/desktop
 ```
 2) Clone down the Github code
 ```
-git clone https://github.com/AndPDale/DevOps-training-practical.git
+git clone https://github.com/ATC-Newcastle/DevOps-training-practical.git
 ```
 
 2.1) Change directory into the Github code
